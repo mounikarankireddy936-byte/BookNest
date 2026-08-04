@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "name": "Mounika Rankireddy",
+      "email": "mounikarankireddy936@gmail.com",
+      "mobile": "9959751551",
+      "gender": "Female",
+      "country": "India",
+      "password": "Mounika@126",
+      "id": "tXagbbY9oTw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

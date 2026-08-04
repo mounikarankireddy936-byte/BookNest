@@ -1,0 +1,51 @@
+.banner{
+    width:90%;
+    height:500px;
+    margin:35px auto;
+    border-radius:25px;
+
+    background:linear-gradient(135deg,#4f46e5,#7c3aed,#9333ea);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:0 15px 35px rgba(79,70,229,.3);
+}
+
+.overlay{
+    width:75%;
+    text-align:center;
+    color:white;
+}
+
+.overlay h1{
+    font-size:64px;
+    font-weight:700;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.overlay p{
+    font-size:22px;
+    line-height:1.7;
+    margin-bottom:35px;
+    opacity:.95;
+}
+
+.overlay button{
+    padding:16px 45px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#4f46e5;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.overlay button:hover{
+    transform:translateY(-3px);
+    background:#f3f4f6;
+}
